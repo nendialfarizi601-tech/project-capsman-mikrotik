@@ -1,4 +1,4 @@
-# project capsman mikrotik
+# project capsman mikrotik (controlled access point system manager)
 implementasikan CAPsMAN dengan Seamless Roaming untuk Optimalisasi Jaringan Wi-Fi
 
 
