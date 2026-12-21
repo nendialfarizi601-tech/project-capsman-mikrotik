@@ -21,6 +21,15 @@ Perangkat Keras yang Digunakan:
 
 - Perangkat Klien: Smartphone, laptop, dan tablet.
 
+Teknologi yang Digunakan:
+
+- CAPsMAN (Controlled Access Point System Manager)
+- CAP (Controlled Access Point)
+- Seamless Roaming 
+- WPAA-PSK
+- DHCP Server
+
+
 
 
 
