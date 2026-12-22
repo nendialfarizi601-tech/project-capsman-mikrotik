@@ -92,23 +92,32 @@ Berdasarkan pengujian, sistem CAPsMAN dapat mempermudah pengelolaan jaringan Wi-
 📕 DAFTAR PUSTAKA
  
 MikroTik. (2024). CAPsMAN — Controlled Access Point System Manager. Diakses dari https://help.mikrotik.com
-​
+
+
 MikroTik. (2024). Wireless CAPsMAN Overview. Diakses dari https://help.mikrotik.com
 ​
+
 MikroTik. (2024). RouterOS Wireless Configuration. Diakses dari https://help.mikrotik.com
 ​
+
 MikroTik. (2024). DHCP Server Configuration. Diakses dari https://help.mikrotik.com
 ​
+
 MikroTik Documentation. (2024). CAPsMAN — Controlled Access Point System Manager. Diakses dari https://help.mikrotik.com
+
 
 Sidik, I. (2023). Jaringan Nirkabel dan Konfigurasi MikroTik. Bandung: Pustaka Teknologi Informasi
 ​
+
 Kurniawan, A. (2022). Panduan Lengkap Administrasi Jaringan dengan MikroTik. Jakarta: Penerbit Informatika
+
 ​
 Prasetyo, B. (2021). Konsep Jaringan Komputer dan Nirkabel. Yogyakarta: Andi Offset
 ​
+
 Sari, R., & Wijaya, D. (2023). Implementasi Seamless Roaming Menggunakan CAPsMAN pada Jaringan Wi-Fi. Jurnal Teknologi dan Jaringan Komputer, 7(2), 45–58
 ​
+
 Tanenbaum, A. S., & Wetherall, D. J. (2021). Computer Networks. (6th ed.). Boston: Pearson
 
 
