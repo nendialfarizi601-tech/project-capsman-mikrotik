@@ -12,15 +12,15 @@ Teknologi CAPsMAN (Controlled Access Point System Manager) yang dikembangkan ole
 
 📂 Perangkat Keras yang Digunakan:
 
-1.Router Utama: MikroTik dengan fitur CAPsMAN, contoh RB750Gr3 atau hEX.
+- Router Utama: MikroTik dengan fitur CAPsMAN, contoh RB750Gr3 atau hEX.
 
-2.Access Point: Perangkat MikroTik yang mendukung mode CAP, seperti cAP, wAP, atau mAP.
+- Access Point: Perangkat MikroTik yang mendukung mode CAP, seperti cAP, wAP, atau mAP.
 
-3.Switch: Switch Ethernet untuk menghubungkan CAPsMAN Manager dengan setiap CAP.
+- Switch: Switch Ethernet untuk menghubungkan CAPsMAN Manager dengan setiap CAP.
 
-4. Kabel UTP: Kabel jaringan untuk menghubungkan setiap perangkat.
+- Kabel UTP: Kabel jaringan untuk menghubungkan setiap perangkat.
 
-5. Perangkat Klien: Smartphone, laptop, dan tablet.
+- Perangkat Klien: Smartphone, laptop, dan tablet.
 
 🛠️ Teknologi yang Digunakan:
 
