@@ -103,7 +103,7 @@ MikroTik. (2024). RouterOS Wireless Configuration. Diakses dari https://help.mik
 MikroTik. (2024). DHCP Server Configuration. Diakses dari https://help.mikrotik.com
 ​
 
-MikroTik Documentation. (2024). CAPsMAN — Controlled Access Point System Manager. Diakses dari https://help.mikrotik.com
+MikroTik Documentation. (2024). Wi-Fi Roaming and 802.11r Fast Transition. Diakses dari https://help.mikrotik.com
 
 
 Sidik, I. (2023). Jaringan Nirkabel dan Konfigurasi MikroTik. Bandung: Pustaka Teknologi Informasi
