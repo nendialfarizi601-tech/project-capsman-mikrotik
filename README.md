@@ -34,7 +34,7 @@ Teknologi CAPsMAN (Controlled Access Point System Manager) yang dikembangkan ole
 
 - DHCP Server
 
-Pengujian Konektivitas dan Cakupan Sinyal:
+'Pengujian Konektivitas dan Cakupan Sinyal'
  
 Tujuannya adalah memastikan setiap area mendapatkan sinyal dan terhubung ke jaringan.
  
@@ -54,7 +54,7 @@ Hasil yang diharapkan:
 ​
 - Perangkat mendapatkan alamat IP secara otomatis.
  
-Pengujian Seamless Roaming
+'Pengujian Seamless Roaming'
  
 Tujuannya adalah memverifikasi koneksi saat berpindah dari satu CAP ke CAP lain.
  
@@ -73,7 +73,7 @@ Aplikasi	Terhenti sejenak	Berjalan stabil
 
 Dengan aktifnya 802.11r, proses otentikasi tidak diulang dari awal sehingga perpindahan antar AP berlangsung lebih cepat.
  
-Pengujian Manajemen Terpusat
+'Pengujian Manajemen Terpusat'
  
 Pengujian ini dilakukan dengan mengubah SSID atau kata sandi pada CAPsMAN Manager. Perubahan tersebut kemudian diperiksa apakah diterapkan oleh seluruh CAP.
  
