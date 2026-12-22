@@ -1,7 +1,7 @@
 # PROJECT CAPsMAN MIKROTIK 
-🧠 Implementasi CAPsMAN dengan Seamless Roaming untuk Optimalisasi Jaringan Wi-Fi
+📁 Implementasi CAPsMAN dengan Seamless Roaming untuk Optimalisasi Jaringan Wi-Fi
 
-📁 Penggunaan jaringan nirkabel (Wi-Fi) saat ini sudah menjadi kebutuhan utama di berbagai lingkungan seperti perkantoran, kampus, sekolah, gedung bertingkat, maupun area publik. Seiring bertambahnya jumlah pengguna dan luasnya cakupan area yang harus dilayani, satu titik akses (Access Point) saja sering kali tidak mencukupi. Diperlukan banyak AP yang bekerja secara terkoordinasi untuk menjamin cakupan sinyal yang merata di seluruh area.
+🧠 Penggunaan jaringan nirkabel (Wi-Fi) saat ini sudah menjadi kebutuhan utama di berbagai lingkungan seperti perkantoran, kampus, sekolah, gedung bertingkat, maupun area publik. Seiring bertambahnya jumlah pengguna dan luasnya cakupan area yang harus dilayani, satu titik akses (Access Point) saja sering kali tidak mencukupi. Diperlukan banyak AP yang bekerja secara terkoordinasi untuk menjamin cakupan sinyal yang merata di seluruh area.
 
 Masalah yang sering muncul saat menggunakan banyak AP secara terpisah antara lain pengguna harus berpindah jaringan secara manual saat bergerak antar area, terjadi putus koneksi saat berpindah dari satu AP ke AP lain, pengaturan setiap AP harus dilakukan satu per satu sehingga tidak efisien, serta kemungkinan terjadinya interferensi antar AP yang berdampingan.
  
