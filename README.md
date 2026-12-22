@@ -89,6 +89,27 @@ Analisis Hasil:
  
 Berdasarkan pengujian, sistem CAPsMAN dapat mempermudah pengelolaan jaringan Wi-Fi pada area yang luas. Pengguna tidak perlu terhubung ulang saat berpindah karena seluruh AP menggunakan konfigurasi yang sama. Fitur Seamless Roaming juga membantu menjaga koneksi tetap stabil saat pengguna bergerak.
 
+📕 DAFTAR PUSTAKA
+ 
+1. MikroTik. (2024). CAPsMAN — Controlled Access Point System Manager. Diakses dari https://help.mikrotik.com
+​
+2. MikroTik. (2024). Wireless CAPsMAN Overview. Diakses dari https://help.mikrotik.com
+​
+3. MikroTik. (2024). RouterOS Wireless Configuration. Diakses dari https://help.mikrotik.com
+​
+4. MikroTik. (2024). DHCP Server Configuration. Diakses dari https://help.mikrotik.com
+​
+5. IEEE. (2016). IEEE Standard for Information Technology—Telecommunications and Information Exchange Between Systems—Local and Metropolitan Area Networks—Specific Requirements—Part 11: Wireless LAN Medium Access Control (MAC) and Physical Layer (PHY) Specifications Amendment 2: Fast BSS Transition. IEEE
+​
+6. Sidik, I. (2023). Jaringan Nirkabel dan Konfigurasi MikroTik. Bandung: Pustaka Teknologi Informasi
+​
+7. Kurniawan, A. (2022). Panduan Lengkap Administrasi Jaringan dengan MikroTik. Jakarta: Penerbit Informatika
+​
+8. Prasetyo, B. (2021). Konsep Jaringan Komputer dan Nirkabel. Yogyakarta: Andi Offset
+​
+9. Sari, R., & Wijaya, D. (2023). Implementasi Seamless Roaming Menggunakan CAPsMAN pada Jaringan Wi-Fi. Jurnal Teknologi dan Jaringan Komputer, 7(2), 45–58
+​
+10. Tanenbaum, A. S., & Wetherall, D. J. (2021). Computer Networks. (6th ed.). Boston: Pearson
 
 
 
