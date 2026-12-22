@@ -89,7 +89,8 @@ Analisis Hasil:
  
 Berdasarkan pengujian, sistem CAPsMAN dapat mempermudah pengelolaan jaringan Wi-Fi pada area yang luas. Pengguna tidak perlu terhubung ulang saat berpindah karena seluruh AP menggunakan konfigurasi yang sama. Fitur Seamless Roaming juga membantu menjaga koneksi tetap stabil saat pengguna bergerak.
 
-📕 DAFTAR PUSTAKA
+
+📕 Daftar Pustaka
  
 MikroTik. (2024). CAPsMAN — Controlled Access Point System Manager. Diakses dari https://help.mikrotik.com
 
