@@ -85,6 +85,11 @@ Hasil yang diharapkan:
 ​
 - Status dan jumlah klien dapat dipantau dari Manager.
 
+Analisis Hasil:
+ 
+Berdasarkan pengujian, sistem CAPsMAN dapat mempermudah pengelolaan jaringan Wi-Fi pada area yang luas. Pengguna tidak perlu terhubung ulang saat berpindah karena seluruh AP menggunakan konfigurasi yang sama. Fitur Seamless Roaming juga membantu menjaga koneksi tetap stabil saat pengguna bergerak.
+
+
 
 
 
