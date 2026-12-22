@@ -25,9 +25,13 @@ Teknologi CAPsMAN (Controlled Access Point System Manager) yang dikembangkan ole
 🛠️ Teknologi yang Digunakan:
 
 - CAPsMAN (Controlled Access Point System Manager)
+
 - CAP (Controlled Access Point)
-- Seamless Roaming 
+
+- Seamless Roaming
+ 
 - WPAA-PSK
+
 - DHCP Server
 
 
