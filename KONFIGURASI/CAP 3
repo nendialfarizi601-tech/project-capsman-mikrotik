@@ -20,3 +20,4 @@ set enabled=yes discovery-interfaces=bridge-LAN
 
 /caps-man cap print
 
+
