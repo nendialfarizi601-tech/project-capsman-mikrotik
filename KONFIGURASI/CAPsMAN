@@ -1,1 +1,6 @@
 CAPsMAN
+
+/system package print
+/system identity
+set name=CAPsMAN-Manager
+
