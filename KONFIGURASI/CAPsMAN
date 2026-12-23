@@ -52,4 +52,6 @@ add chain=srcnat out-interface=ether1 action=masquerade
 /caps-man configuration print
 /caps-man provisioning print
 
+/caps-man registration-table print
+
 
