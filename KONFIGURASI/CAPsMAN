@@ -13,6 +13,47 @@ add bridge=bridge-LAN interface=ether2
 /ip address
 add address=192.168.50.1/24 interface=bridge-LAN network=192.168.50.0
 
+/ip pool
+add name=POOL-MGMT ranges=192.168.50.100-192.168.50.200
+/ip dhcp-server
+add name=DHCP-MGMT address-pool=POOL-MGMT interface=bridge-LAN lease-time=1d
+/ip dhcp-server network
+add address=192.168.50.0/24 gateway=192.168.50.1 dns-server=8.8.8.8,1.1.1.1
+
+/caps-man manager
+set enabled=yes
+/caps-man manager interface
+set [find default=yes] interface=bridge-LAN
+
+/caps-man security
+add name=wifi-keamanan \
+authentication-types=wpa2-psk \
+encryption=aes-ccm \
+passphrase=SandiWifiSaya123 \
+ft=yes \
+ft-over-ds=yes
+
+/caps-man configuration
+add name=wifi-profil \
+mode=ap \
+ssid=WIFI-KAMPUS \
+security=wifi-keamanan \
+country=indonesia
+
+/caps-man provisioning
+add action=create-dynamic-enabled \
+master-configuration=wifi-profil
+
+/ip firewall nat
+add chain=srcnat out-interface=ether1 action=masquerade
+
+/caps-man manager print
+/caps-man security print
+/caps-man configuration print
+/caps-man provisioning print
+
+
+
 
 
 
