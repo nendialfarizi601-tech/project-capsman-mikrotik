@@ -5,12 +5,12 @@ CAPsMAN
 /system identity
 set name=CAPsMAN-Manager
 
-/interface bridge     = buat bidge
+/interface bridge
 add name=bridge-LAN
 /interface bridge port
 add bridge=bridge-LAN interface=ether2
 
-/ip address.      = IP Address 
+/ip address
 add address=192.168.50.1/24 interface=bridge-LAN network=192.168.50.0
 
 
